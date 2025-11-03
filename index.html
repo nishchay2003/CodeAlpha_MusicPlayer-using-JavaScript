@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="music-player">
+        <div class="player-header">
+            <h1>Music Player</h1>
+        </div>
+
+        <div class="album-art">
+            <img id="album-image" src="images.png" alt="Album Art">
+        </div>
+
+        <div class="song-info">
+            <h2 id="song-title">Select a song</h2>
+            <p id="artist-name">Artist</p>
+        </div>
+
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="prev-btn">⏮</button>
+            <button id="play-btn">▶</button>
+            <button id="next-btn">⏭</button>
+        </div>
+
+        <div class="volume-container">
+            <span>🔊</span>
+            <input type="range" id="volume-slider" min="0" max="100" value="50">
+        </div>
+
+        <div class="playlist-container">
+            <h3>Playlist</h3>
+            <ul id="playlist"></ul>
+        </div>
+
+        <div class="autoplay-container">
+            <label>
+                <input type="checkbox" id="autoplay-toggle">
+                Autoplay
+            </label>
+        </div>
+    </div>
+
+    <audio id="audio-player"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
